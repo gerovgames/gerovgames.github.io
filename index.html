@@ -1,28 +1,74 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Coming Soon</title>
-    <link href="https://fonts.cdnfonts.com/css/electronic-highway-sign" rel="stylesheet">
-    <link href="styles.css" rel="stylesheet">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Gerov Games · Play Ocean Outlaws</title>
+  <meta name="description" content="Play Ocean Outlaws free in your browser. Steer a pirate ship across five seas, upgrade your cannons and take on the Kraken.">
+  <meta name="theme-color" content="#061c32">
+  <link rel="canonical" href="https://gerovgames.com/">
+  <meta property="og:title" content="Ocean Outlaws · Gerov Games">
+  <meta property="og:description" content="One pirate ship, five seas and a very angry Kraken. Play free in your browser.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://gerovgames.com/">
+  <meta property="og:image" content="https://gerovgames.com/games/ocean-outlaws/wide.webp">
+  <meta property="og:image:alt" content="The red sails of Ocean Outlaws above a cresting wave.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/logo.svg" type="image/svg+xml">
+  <link rel="preload" href="/lilita.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="/styles.css">
+  <script defer src="/games.js"></script>
 </head>
 <body>
-    <div class="coming-soon neon-text cursor typewriter-animation" data-text="coming soon">
-        COMING SOON
-    </div>
-    <img src="2dplayer.gif" alt="2D Player" class="running-player">
-    <script>
-        let textWrapper = document.querySelector('.coming-soon');
-        let playerGif = document.querySelector('.running-player');
-
-        textWrapper.addEventListener('animationend', function () {
-            this.classList.remove('cursor', 'typewriter-animation');
-            playerGif.classList.add('animate');
-        });
-        playerGif.addEventListener('animationend', function () {
-            playerGif.classList.remove('animate');
-        });
-    </script>
+  <header>
+    <a class="brand" href="/" aria-label="Gerov Games home"><img src="/logo.svg" width="46" height="35" alt="">Gerov<span>Games</span></a>
+    <a class="guide" href="#controls" data-open="guide">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M9.3 9a2.8 2.8 0 1 1 4 2.5c-1.3.7-1.3 1.1-1.3 2.1M12 17v.1"/></svg>
+      How to play
+    </a>
+  </header>
+  <main>
+    <article aria-labelledby="name">
+      <h1 id="name" class="sr">Ocean Outlaws</h1>
+      <picture>
+        <source media="(max-aspect-ratio: 9/10)" srcset="/games/ocean-outlaws/portrait.webp" width="992" height="1586">
+        <img src="/games/ocean-outlaws/wide.webp" alt="Ocean Outlaws. A red-sailed pirate ship races through the waves past the Kraken’s tentacles." width="1672" height="941" fetchpriority="high">
+      </picture>
+      <div class="pitch">
+        <p>Outrun the fleet. Sink the Kraken.</p>
+        <div class="actions">
+          <a class="play" href="https://oceanoutlaws.gerov.dev/" aria-label="Play Ocean Outlaws free">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4Q6 1.8 8 3l13 8q1.6 1 0 2L8 21Q6 22.2 6 20z" fill="currentColor" stroke="none"/></svg>
+            Play free
+          </a>
+          <a class="watch" href="/games/ocean-outlaws/kraken.mp4" data-open="movie">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="6" width="13.5" height="12" rx="3"/><path d="M15.5 10 22 6v12l-6.5-4z"/></svg>
+            Watch gameplay
+          </a>
+        </div>
+        <span class="note">Play in your browser · No download needed</span>
+      </div>
+    </article>
+    <section id="controls">
+      <h2>How to play</h2>
+      <p><b>Take the helm.</b> Drag anywhere to steer. Your cannons aim and fire automatically.</p>
+      <p><b>Dodge the red circles.</b> Tap to dash clear before a mortar hits. On a keyboard, steer with WASD and dash with Space.</p>
+      <p><b>Build your ship.</b> Pick upgrades as you sail. Keep them across all five seas and take on the Kraken.</p>
+      <a class="play" href="https://oceanoutlaws.gerov.dev/">Play Ocean Outlaws</a>
+      <a class="challenge" href="https://oceanoutlaws.gerov.dev/?run=12&amp;beat=6500">Try the 6,500-point challenge</a>
+    </section>
+  </main>
+  <footer>
+    <a href="https://gerov.dev/">Made by Velislav Gerov</a>
+    <nav aria-label="Ocean Outlaws"><a href="https://oceanoutlaws.gerov.dev/ios-support">Support</a><a href="https://oceanoutlaws.gerov.dev/ios-privacy">Privacy</a></nav>
+  </footer>
+  <dialog id="guide" aria-label="How to play Ocean Outlaws">
+    <form method="dialog"><button aria-label="Close guide" autofocus>×</button></form>
+  </dialog>
+  <dialog id="movie" aria-label="Ocean Outlaws gameplay">
+    <form method="dialog"><strong>Ocean Outlaws</strong><button aria-label="Close gameplay" autofocus>×</button></form>
+    <video playsinline controls preload="none" width="1200" height="800" aria-label="A pirate ship dodges strikes from the Kraken. Instrumental music."></video>
+    <a class="play" href="https://oceanoutlaws.gerov.dev/">Play free</a>
+  </dialog>
 </body>
 </html>
