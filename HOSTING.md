@@ -1,6 +1,8 @@
 # Gerov Games
 
-The homepage features Ocean Outlaws first and Wreckmates at /#wreckmates. Wreckmates runs at https://wreckmates.gerov.dev/. The csarcade panel uses its live social image and links to the cabinet and Ticket Park. Keep lesson releases independent. Test both gameplay dialogs, both Play links and the game-specific support and privacy links. Its original 3D demo stays at /ocean-outlaws/. The game itself is hosted separately at https://oceanoutlaws.gerov.dev/.
+The homepage lists Wreckmates, Ocean Outlaws and csarcade in that order. Keep all three scene images inside their own sections. The two gameplay previews and both guides open in native dialogs. All three Play links go to the corresponding games. The original ship demo remains at /ocean-outlaws/. The csarcade lesson schedule is independent.
+
+The pixel controller, wordmark and Wreckmates lettering are SVGs generated from pixel-art.mjs. Run `node pixel-art.mjs` after changing their source. When changing the page structure, ship new versioned CSS and JS filenames together with index.html and publish.sh. Cloudflare may give static assets a four-hour browser lifetime. Leave the old resources available for cached HTML.
 
 ## Publish
 

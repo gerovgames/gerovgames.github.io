@@ -75,7 +75,7 @@
   open.title='Web privacy'
   open.setAttribute('aria-label','Web privacy')
   open.type='button'
-  const footer = document.querySelector('footer')
+  const footer = document.querySelector('footer:not(#game-credit)')
   const nav = kind==='wm' && document.getElementById('pause')?.parentElement
   open.className=nav?'':footer?'link':'float'
   open.innerHTML=footer?'Web privacy':'<svg width="20" height="22" viewBox="0 0 20 22" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M10 0 19 4v6q0 7-9 12Q1 17 1 10V4zm0 3L4 6v4q0 5 6 9 6-4 6-9V6zM9 6h2v2H9zm0 4h2v5H9z"/></svg>'
