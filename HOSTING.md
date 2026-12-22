@@ -1,6 +1,6 @@
 # Gerov Games
 
-The homepage features Ocean Outlaws. Its original 3D demo stays at /ocean-outlaws/. The game itself is hosted separately at https://oceanoutlaws.gerov.dev/.
+The homepage features Ocean Outlaws first and Wreckmates at /#wreckmates. Wreckmates runs at https://wreckmates.gerov.dev/. Test both gameplay dialogs, both Play links and the game-specific support and privacy links. Its original 3D demo stays at /ocean-outlaws/. The game itself is hosted separately at https://oceanoutlaws.gerov.dev/.
 
 ## Publish
 

@@ -92,3 +92,35 @@ video{width:100%;height:auto;max-height:calc(90dvh - 166px);background:black}
   .pitch{top:35vw;width:100%}
   article:after{background:linear-gradient(to top,var(--navy) 10%,#021328a8 28%,transparent 60%)}
 }
+
+.jump{margin-left:auto;margin-right:clamp(12px,3vw,48px);font:clamp(16px,1.35vw,22px) Lilita,system-ui;color:var(--gold);padding-block:12px}
+#wreckmates{position:relative;max-width:1800px;margin:auto;background:#180f24;isolation:isolate;overflow:hidden}
+.wm-art,.wm-art:after,.wm-art img{position:absolute;inset:0;width:100%;height:100%}
+.wm-art{z-index:-1}
+.wm-art img{object-fit:cover;object-position:8% center}
+.wm-art:after{content:"";background:linear-gradient(90deg,transparent 35%,#160e20dd 58%,#120c1efc)}
+.wm-copy{position:relative;display:grid;justify-items:center;text-align:center;margin-left:53%;padding:clamp(60px,8vw,164px) 2vw;gap:clamp(14px,1.6vw,30px)}
+#wm-name{font:normal clamp(38px,5.75vw,102px)/1 Lilita,system-ui;letter-spacing:-.045em;text-transform:uppercase;transform:skewX(-7deg);color:#fff7d9;text-shadow:0 .06em #962c1c,0 .11em #271125}
+#wm-name span{color:#ff9929}
+.wm-copy>p{font:clamp(19px,1.8vw,36px)/1.1 Lilita,system-ui}
+.wm-copy details{width:95%;max-width:440px;line-height:1.55}
+.wm-copy summary{cursor:pointer;color:#ffcc77;padding:8px;font:20px Lilita,system-ui}
+.wm-copy nav{font-size:14px;color:#cfc5d6}
+.wm-copy nav a{text-decoration:underline;text-underline-offset:4px;padding-block:10px}
+#drive video{height:auto;max-height:62svh;width:100%}
+@media(max-width:980px){
+  .wm-art{position:relative;aspect-ratio:2.33}
+  .wm-art:after{background:linear-gradient(0deg,#180f24,transparent 32%)}
+  .wm-copy{margin:-3vw auto 0;padding:0 12px 42px;gap:16px}
+  #wm-name{font-size:clamp(36px,11vw,76px)}
+}
+@media(max-width:540px){
+  header .brand{font-size:20px}
+  header .brand img{width:1.2em}
+  header .guide,header .jump{font-size:15px}
+  header .jump{margin-right:12px}
+  header .guide svg{display:none}
+  .wm-copy>p{font-size:18px}
+  .wm-copy .actions a{padding:.75em .85em;font-size:17px}
+}
+@media(max-width:374px){header .brand img{display:none}header .brand{font-size:17px}header .guide,header .jump{font-size:14px}}
