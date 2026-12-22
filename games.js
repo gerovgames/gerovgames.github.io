@@ -10,7 +10,10 @@ if (typeof HTMLDialogElement !== 'undefined' && HTMLDialogElement.prototype.show
       modal.showModal();
       modal.scrollTop = 0;
       if (film) {
-        if (!film.src) film.src = trigger.href;
+        if (!film.src) {
+          const compact = matchMedia('(max-width: 900px)').matches || navigator.connection?.saveData;
+          film.src = compact && trigger.dataset.mobile ? trigger.dataset.mobile : trigger.href;
+        }
         film.currentTime = 0;
         film.play().catch(() => {}); // Native controls stay available if autoplay is denied.
       }
